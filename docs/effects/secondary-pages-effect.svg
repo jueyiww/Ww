@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-label="中国人民大学智慧班牌二级窗口页面效果图">
+  <title>中国人民大学智慧班牌二级窗口页面效果图</title>
+  <defs>
+    <linearGradient id="pageBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.55" stop-color="#fffdfb"/><stop offset="1" stop-color="#faf5f4"/></linearGradient>
+    <linearGradient id="rucBar" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#bd1b2e"/><stop offset="1" stop-color="#820d1b"/></linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#61222a" flood-opacity="0.16"/></filter>
+    <style>
+      .cn{font-family:'Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','Heiti SC',sans-serif;dominant-baseline:central}.en{font-family:Georgia,'Times New Roman',serif;letter-spacing:2px}.label{fill:#747474;font-size:18px;letter-spacing:1px}.h1{fill:#242424;font-size:64px;font-weight:500}.red{fill:#a51324}.muted{fill:#747474}.card{fill:white;stroke:#f1e8ea;stroke-width:1;filter:url(#softShadow)}.small{font-size:22px}.med{font-size:28px}.big{font-size:42px;font-weight:700}.thin{font-weight:300}.badgeText{fill:white;font-size:18px;font-weight:700}
+    </style>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#pageBg)"/>
+  <circle cx="918" cy="125" r="145" fill="none" stroke="#a51324" stroke-opacity="0.04" stroke-width="12"/>
+  <circle cx="918" cy="125" r="115" fill="none" stroke="#a51324" stroke-opacity="0.035" stroke-width="3"/>
+  <text class="cn" x="879" y="238" fill="#a51324" opacity="0.045" font-size="26" font-weight="700">1937</text>
+  
+  <g class="cn">
+    <circle cx="94" cy="72" r="36" fill="none" stroke="#a51324" stroke-width="4"/>
+    <text x="68" y="72" fill="#a51324" font-size="22" font-weight="800">人大</text>
+    <text x="146" y="61" fill="#a51324" font-size="34" font-weight="800" letter-spacing="4">中国人民大学</text>
+    <text class="en" x="148" y="98" fill="#a51324" font-size="14">RENMIN UNIVERSITY OF CHINA</text>
+    <line x1="426" y1="38" x2="426" y2="108" stroke="#a51324" stroke-width="2" opacity="0.7"/>
+    <text x="456" y="71" fill="#a51324" font-size="34" font-weight="800" letter-spacing="4">立德楼</text>
+    <text x="962" y="67" fill="#4b4b4b" text-anchor="end" font-size="26">2025年06月06日</text>
+    <text x="962" y="111" fill="#4b4b4b" text-anchor="end" font-size="26">星期五</text>
+  </g>
+  <g class="cn">
+    <rect class="card" x="58" y="174" width="964" height="142" rx="12"/>
+    <rect x="98" y="202" width="86" height="86" rx="22" fill="#a51324"/><text x="141" y="245" fill="white" text-anchor="middle" font-size="42">▧</text>
+    <text x="214" y="226" fill="#242424" font-size="54" font-weight="800">二级窗口页面效果图</text>
+    <text x="214" y="282" fill="#747474" font-size="20">ROOM PROFILE · CULTURE · NEWS · PATROL · ATTENDANCE</text>
+    <g class="cn"><rect class="card" x="58" y="368" width="462" height="330" rx="22"/><rect x="90" y="402" width="76" height="76" rx="20" fill="#a51324"/><text x="128" y="440" text-anchor="middle" fill="white" font-size="38">ⓘ</text><text x="190" y="426" fill="#242424" font-size="34" font-weight="800">教室简介</text><text x="190" y="464" fill="#747474" font-size="17">SECONDARY PAGE</text><line x1="90" x2="488" y1="494" y2="494" stroke="#eadfe1"/><text x="96" y="536" fill="#555" font-size="23">100席同传 · 高清投屏 · 直播录播</text><rect x="96" y="582" width="386" height="70" rx="12" fill="#fff7f7"/><text x="118" y="617" fill="#a51324" font-size="22">点击首页入口进入，保持人大红白卡片体系</text></g><g class="cn"><rect class="card" x="560" y="368" width="462" height="330" rx="22"/><rect x="592" y="402" width="76" height="76" rx="20" fill="#a51324"/><text x="630" y="440" text-anchor="middle" fill="white" font-size="38">校</text><text x="692" y="426" fill="#242424" font-size="34" font-weight="800">校园文化宣传</text><text x="692" y="464" fill="#747474" font-size="17">SECONDARY PAGE</text><line x1="592" x2="990" y1="494" y2="494" stroke="#eadfe1"/><text x="598" y="536" fill="#555" font-size="23">实事求是 · 明德课堂 · 书香校园</text><rect x="598" y="582" width="386" height="70" rx="12" fill="#fff7f7"/><text x="620" y="617" fill="#a51324" font-size="22">点击首页入口进入，保持人大红白卡片体系</text></g><g class="cn"><rect class="card" x="58" y="750" width="462" height="330" rx="22"/><rect x="90" y="784" width="76" height="76" rx="20" fill="#a51324"/><text x="128" y="822" text-anchor="middle" fill="white" font-size="38">新</text><text x="190" y="808" fill="#242424" font-size="34" font-weight="800">校园新闻</text><text x="190" y="846" fill="#747474" font-size="17">SECONDARY PAGE</text><line x1="90" x2="488" y1="876" y2="876" stroke="#eadfe1"/><text x="96" y="918" fill="#555" font-size="23">新闻 / 通知 / 讲座滚动展示</text><rect x="96" y="964" width="386" height="70" rx="12" fill="#fff7f7"/><text x="118" y="999" fill="#a51324" font-size="22">点击首页入口进入，保持人大红白卡片体系</text></g><g class="cn"><rect class="card" x="560" y="750" width="462" height="330" rx="22"/><rect x="592" y="784" width="76" height="76" rx="20" fill="#a51324"/><text x="630" y="822" text-anchor="middle" fill="white" font-size="38">◉</text><text x="692" y="808" fill="#242424" font-size="34" font-weight="800">在线巡视查看</text><text x="692" y="846" fill="#747474" font-size="17">SECONDARY PAGE</text><line x1="592" x2="990" y1="876" y2="876" stroke="#eadfe1"/><text x="598" y="918" fill="#555" font-size="23">讲台、学生区、门口、机柜授权巡视</text><rect x="598" y="964" width="386" height="70" rx="12" fill="#fff7f7"/><text x="620" y="999" fill="#a51324" font-size="22">点击首页入口进入，保持人大红白卡片体系</text></g><g class="cn"><rect class="card" x="58" y="1132" width="462" height="330" rx="22"/><rect x="90" y="1166" width="76" height="76" rx="20" fill="#a51324"/><text x="128" y="1204" text-anchor="middle" fill="white" font-size="38">✓</text><text x="190" y="1190" fill="#242424" font-size="34" font-weight="800">考勤签到</text><text x="190" y="1228" fill="#747474" font-size="17">SECONDARY PAGE</text><line x1="90" x2="488" y1="1258" y2="1258" stroke="#eadfe1"/><text x="96" y="1300" fill="#555" font-size="23">刷卡 / 扫码 / 人脸与到课统计</text><rect x="96" y="1346" width="386" height="70" rx="12" fill="#fff7f7"/><text x="118" y="1381" fill="#a51324" font-size="22">点击首页入口进入，保持人大红白卡片体系</text></g><g class="cn"><rect class="card" x="560" y="1132" width="462" height="330" rx="22"/><rect x="592" y="1166" width="76" height="76" rx="20" fill="#a51324"/><text x="630" y="1204" text-anchor="middle" fill="white" font-size="38">▦</text><text x="692" y="1190" fill="#242424" font-size="34" font-weight="800">二级入口总览</text><text x="692" y="1228" fill="#747474" font-size="17">SECONDARY PAGE</text><line x1="592" x2="990" y1="1258" y2="1258" stroke="#eadfe1"/><text x="598" y="1300" fill="#555" font-size="23">围绕首页风格统一延展</text><rect x="598" y="1346" width="386" height="70" rx="12" fill="#fff7f7"/><text x="620" y="1381" fill="#a51324" font-size="22">点击首页入口进入，保持人大红白卡片体系</text></g>
+    <rect x="58" y="1550" width="964" height="170" rx="22" fill="url(#rucBar)" filter="url(#softShadow)"/>
+    <text x="104" y="1610" fill="white" font-size="32" font-weight="800">设计原则</text>
+    <text x="104" y="1665" fill="white" opacity="0.9" font-size="25">所有二级页继承首页顶部品牌、时间区、红色强调线、白底阴影卡片与底部校史横幅。</text>
+  </g>
+  <rect x="0" y="1828" width="1080" height="92" fill="url(#rucBar)"/>
+  <line x1="0" y1="1824" x2="1080" y2="1824" stroke="#a51324" stroke-width="5"/>
+  <text class="cn" x="78" y="1875" fill="white" opacity="0.32" font-size="17" letter-spacing="6">实事求是</text>
+  <text class="en" x="760" y="1876" fill="white" opacity="0.75" font-size="17">RENMIN UNIVERSITY OF CHINA</text>
+</svg>

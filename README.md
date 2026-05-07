@@ -12,6 +12,20 @@
 - 在线巡视查看：讲台、学生区、门口、设备机柜等授权巡视卡片。
 - 考勤签到：刷卡/扫码/人脸入口、到课统计和签到记录。
 
+## 效果图
+
+已在 `docs/effects/` 生成 3 张 1080×1920 SVG 效果图，可直接用浏览器或设计工具打开查看：
+
+- 首页效果图：[`docs/effects/home-effect.svg`](docs/effects/home-effect.svg)
+- 周课表效果图：[`docs/effects/weekly-schedule-effect.svg`](docs/effects/weekly-schedule-effect.svg)
+- 二级窗口页面总览效果图：[`docs/effects/secondary-pages-effect.svg`](docs/effects/secondary-pages-effect.svg)
+
+如需重新生成效果图，可运行：
+
+```bash
+node scripts/generate-effects.js
+```
+
 ## 本地查看
 
 ```bash

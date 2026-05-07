@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-label="中国人民大学智慧班牌首页效果图">
+  <title>中国人民大学智慧班牌首页效果图</title>
+  <defs>
+    <linearGradient id="pageBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.55" stop-color="#fffdfb"/><stop offset="1" stop-color="#faf5f4"/></linearGradient>
+    <linearGradient id="rucBar" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#bd1b2e"/><stop offset="1" stop-color="#820d1b"/></linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#61222a" flood-opacity="0.16"/></filter>
+    <style>
+      .cn{font-family:'Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','Heiti SC',sans-serif;dominant-baseline:central}.en{font-family:Georgia,'Times New Roman',serif;letter-spacing:2px}.label{fill:#747474;font-size:18px;letter-spacing:1px}.h1{fill:#242424;font-size:64px;font-weight:500}.red{fill:#a51324}.muted{fill:#747474}.card{fill:white;stroke:#f1e8ea;stroke-width:1;filter:url(#softShadow)}.small{font-size:22px}.med{font-size:28px}.big{font-size:42px;font-weight:700}.thin{font-weight:300}.badgeText{fill:white;font-size:18px;font-weight:700}
+    </style>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#pageBg)"/>
+  <circle cx="918" cy="125" r="145" fill="none" stroke="#a51324" stroke-opacity="0.04" stroke-width="12"/>
+  <circle cx="918" cy="125" r="115" fill="none" stroke="#a51324" stroke-opacity="0.035" stroke-width="3"/>
+  <text class="cn" x="879" y="238" fill="#a51324" opacity="0.045" font-size="26" font-weight="700">1937</text>
+  
+  <g class="cn">
+    <circle cx="94" cy="86" r="36" fill="none" stroke="#a51324" stroke-width="4"/>
+    <text x="68" y="86" fill="#a51324" font-size="22" font-weight="800">人大</text>
+    <text x="146" y="75" fill="#a51324" font-size="34" font-weight="800" letter-spacing="4">中国人民大学</text>
+    <text class="en" x="148" y="112" fill="#a51324" font-size="14">RENMIN UNIVERSITY OF CHINA</text>
+    <line x1="426" y1="52" x2="426" y2="122" stroke="#a51324" stroke-width="2" opacity="0.7"/>
+    <text x="456" y="85" fill="#a51324" font-size="34" font-weight="800" letter-spacing="4">立德楼</text>
+    <text x="962" y="81" fill="#4b4b4b" text-anchor="end" font-size="26">2025年06月06日</text>
+    <text x="962" y="125" fill="#4b4b4b" text-anchor="end" font-size="26">星期五</text>
+  </g>
+  <g class="cn">
+    <text class="h1" x="58" y="274">多功能教室100人同传</text>
+    <text x="58" y="342" fill="#525252" font-size="27">Multifunctional Lecture Theatre (100 seats)</text>
+    <text x="58" y="382" fill="#525252" font-size="27">Simultaneous Interpreting Studio</text>
+    <text x="970" y="365" fill="#a51324" text-anchor="end" font-size="112" font-weight="300" letter-spacing="6">0403</text>
+    <rect x="0" y="470" width="1080" height="14" fill="url(#rucBar)"/>
+    
+  <g class="cn">
+    <rect class="card" x="58" y="536" width="462" height="430" rx="10"/>
+    <rect x="90" y="578" width="58" height="58" rx="15" fill="#a51324"/>
+    <text x="119" y="608" fill="white" text-anchor="middle" font-size="28" font-weight="700">▤</text>
+    <text x="170" y="596" fill="#242424" font-size="30" font-weight="800">当前课程</text>
+    <text x="170" y="624" fill="#b9b1b1" font-size="15" letter-spacing="1">CURRENT COURSE</text>
+    <line x1="88" y1="662" x2="474" y2="662" stroke="#e4dfe0" stroke-width="2"/>
+    <line x1="170" y1="662" x2="264" y2="662" stroke="#a51324" stroke-width="3"/>
+    <text x="120" y="748" fill="#a51324" font-size="30">[本]</text><text x="190" y="748" fill="#242424" font-size="31" font-weight="800">中国近现代史纲要</text><text x="190" y="830" fill="#242424" font-size="26">14:45 - 15:30</text><text x="190" y="904" fill="#454545" font-size="25">♙ 储著武</text>
+  </g>
+    
+  <g class="cn">
+    <rect class="card" x="560" y="536" width="462" height="430" rx="10"/>
+    <rect x="592" y="578" width="58" height="58" rx="15" fill="#a51324"/>
+    <text x="621" y="608" fill="white" text-anchor="middle" font-size="28" font-weight="700">◷</text>
+    <text x="672" y="596" fill="#242424" font-size="30" font-weight="800">时间</text>
+    <text x="672" y="624" fill="#b9b1b1" font-size="15" letter-spacing="1">TIME</text>
+    <line x1="590" y1="662" x2="976" y2="662" stroke="#e4dfe0" stroke-width="2"/>
+    <line x1="672" y1="662" x2="766" y2="662" stroke="#a51324" stroke-width="3"/>
+    <text x="791" y="765" fill="#242424" text-anchor="middle" font-size="88" font-weight="300" letter-spacing="5">15:29</text><line x1="610" y1="850" x2="970" y2="850" stroke="#d8d3d3" stroke-width="2"/><text x="690" y="908" fill="#242424" text-anchor="middle" font-size="25">2025年06月06日</text><text x="895" y="908" fill="#242424" text-anchor="middle" font-size="25">星期五</text>
+  </g>
+    
+  <g class="cn">
+    <rect class="card" x="58" y="1010" width="462" height="430" rx="10"/>
+    <rect x="90" y="1052" width="58" height="58" rx="15" fill="#a51324"/>
+    <text x="119" y="1082" fill="white" text-anchor="middle" font-size="28" font-weight="700">▣</text>
+    <text x="170" y="1070" fill="#242424" font-size="30" font-weight="800">下节课程</text>
+    <text x="170" y="1098" fill="#b9b1b1" font-size="15" letter-spacing="1">NEXT COURSE</text>
+    <line x1="88" y1="1136" x2="474" y2="1136" stroke="#e4dfe0" stroke-width="2"/>
+    <line x1="170" y1="1136" x2="264" y2="1136" stroke="#a51324" stroke-width="3"/>
+    <text x="120" y="1222" fill="#a51324" font-size="30">[本]</text><text x="190" y="1222" fill="#242424" font-size="31" font-weight="800">中国近现代史纲要</text><text x="190" y="1304" fill="#242424" font-size="26">16:00 - 16:45</text><text x="190" y="1378" fill="#454545" font-size="25">♙ 储著武</text>
+  </g>
+    
+  <g class="cn">
+    <rect class="card" x="560" y="1010" width="462" height="430" rx="10"/>
+    <rect x="592" y="1052" width="58" height="58" rx="15" fill="#a51324"/>
+    <text x="621" y="1082" fill="white" text-anchor="middle" font-size="28" font-weight="700">％</text>
+    <text x="672" y="1070" fill="#242424" font-size="30" font-weight="800">温湿度监测</text>
+    <text x="672" y="1098" fill="#b9b1b1" font-size="15" letter-spacing="1">ENVIRONMENT</text>
+    <line x1="590" y1="1136" x2="976" y2="1136" stroke="#e4dfe0" stroke-width="2"/>
+    <line x1="672" y1="1136" x2="766" y2="1136" stroke="#a51324" stroke-width="3"/>
+    <text x="615" y="1215" font-size="28">室内温度：</text><text x="900" y="1215" font-size="28" text-anchor="end">23.8 ℃</text><text x="615" y="1292" font-size="28">室内湿度：</text><text x="900" y="1292" font-size="28" text-anchor="end">46 %</text><text x="615" y="1369" font-size="28">二氧化碳：</text><text x="900" y="1369" font-size="28" text-anchor="end">612 ppm</text>
+  </g>
+    <rect class="card" x="58" y="1480" width="964" height="205" rx="8"/>
+    <rect x="58" y="1480" width="108" height="205" fill="#a51324"/>
+    <text x="112" y="1583" fill="white" font-size="28" writing-mode="tb" glyph-orientation-vertical="0">功能介绍</text>
+    <text x="208" y="1542" fill="#444" font-size="28">100席位同声传译、配备高清显示系统、无线投屏、文件推送、</text>
+    <text x="208" y="1600" fill="#444" font-size="28">投票答题、选人答题、教学过程数据记录、触控屏幕、</text>
+    <text x="208" y="1658" fill="#444" font-size="28">常态化直播录播。</text>
+    <path d="M116 1715 H964 L1022 1830 H58 Z" fill="white" filter="url(#softShadow)"/>
+    <text x="236" y="1772" text-anchor="middle" fill="#a51324" font-size="40">▱</text><text x="236" y="1820" text-anchor="middle" fill="#555" font-size="23">活动</text><text x="460" y="1772" text-anchor="middle" fill="#a51324" font-size="40">☞</text><text x="460" y="1820" text-anchor="middle" fill="#555" font-size="23">教学示范</text><text x="684" y="1772" text-anchor="middle" fill="#a51324" font-size="40">☝</text><text x="684" y="1820" text-anchor="middle" fill="#555" font-size="23">操作演示</text><text x="908" y="1772" text-anchor="middle" fill="#a51324" font-size="40">▦</text><text x="908" y="1820" text-anchor="middle" fill="#555" font-size="23">课表</text>
+  </g>
+  <rect x="0" y="1828" width="1080" height="92" fill="url(#rucBar)"/>
+  <line x1="0" y1="1824" x2="1080" y2="1824" stroke="#a51324" stroke-width="5"/>
+  <text class="cn" x="78" y="1875" fill="white" opacity="0.32" font-size="17" letter-spacing="6">实事求是</text>
+  <text class="en" x="760" y="1876" fill="white" opacity="0.75" font-size="17">RENMIN UNIVERSITY OF CHINA</text>
+</svg>
